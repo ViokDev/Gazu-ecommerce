@@ -1,0 +1,12 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+*.pem
+*.key
+
+# Build Outputs
+bin/
+*.exe
+*.test
