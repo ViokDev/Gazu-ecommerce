@@ -16,3 +16,6 @@ backend/bin/
 # OS & Editor Files
 .DS_Store
 Thumbs.db
+
+docs/
+*.md
